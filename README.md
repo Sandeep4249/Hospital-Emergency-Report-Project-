@@ -158,7 +158,7 @@ Emergency rooms need to know how many patients are coming in, how long they wait
 
 **Sandeep Singh**
 Marketing & Business Operations professional transitioning into Data Analytics
-🔗 LinkedIn: _add your link_ · 💻 GitHub: _add your link_
+🔗 LinkedIn:https://www.linkedin.com/in/sandeep-singh-9885b123b/ · 💻 GitHub: Sandeep4249
 
 ---
 
